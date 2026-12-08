@@ -39,7 +39,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Mount EESSI CernVM-FS repository
-        uses: eessi/github-action-eessi@v3
+        uses: eessi/github-action-eessi@834df09f7d60de47f10a7cbf59b470d69b9e2852 # v3
         with:
           eessi_stack_version: '${{matrix.EESSI_VERSION}}'
 

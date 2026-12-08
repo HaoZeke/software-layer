@@ -133,7 +133,7 @@ jobs:
           lscpu
 
       - name: Mount EESSI CernVM-FS repository
-        uses: eessi/github-action-eessi@v3
+        uses: eessi/github-action-eessi@834df09f7d60de47f10a7cbf59b470d69b9e2852 # v3
         with:
           eessi_stack_version: '${{matrix.EESSI_VERSION}}'
 
