@@ -27,6 +27,26 @@ easyconfigs:
   - Boost.Python-NumPy-1.90.0-gfbf-2026.1.eb
   - zlib-ng-2.3.2-GCCcore-15.2.0.eb
   - dill-0.4.1-GCCcore-15.2.0.eb
+  - petsc4py-3.25.0-foss-2026.1.eb:
+      options:
+        # see https://github.com/easybuilders/easybuild-easyconfigs/pull/27121
+        from-commit: a233acc4c97effd047545e9e91124f6e8e47ce15
+  - VCFtools-0.1.17-GCC-15.2.0.eb:
+      options:
+        # see https://github.com/easybuilders/easybuild-easyconfigs/pull/27115
+        from-commit: 1be140841a7966ae64948717df24093a31dcfe60
+  - ncview-2.1.11-gompi-2026.1.eb:
+      options:
+        # see https://github.com/easybuilders/easybuild-easyconfigs/pull/27118
+        from-commit: 7b648b284832ebdfafea505913dd3488befab098
+  - mpifileutils-0.12.1-gompi-2026.1.eb:
+      options:
+        # see https://github.com/easybuilders/easybuild-easyconfigs/pull/27117
+        from-commit: 89431df5e7b22918e64c0d89e219119d809cba25
+  - Scalasca-2.6.2-gompi-2026.1.eb:
+      options:
+        # see https://github.com/easybuilders/easybuild-easyconfigs/pull/27114
+        from-commit: 28542b9e65a979d338f5ff09e5e0fed1a45e292f
   - cairomm-1.19.1-GCCcore-15.2.0.eb:
       options:
         # See https://github.com/easybuilders/easybuild-easyconfigs/pull/27388
