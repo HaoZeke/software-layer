@@ -4,6 +4,14 @@
 easyconfigs:
   - TDEP-25.03-foss-2026.1.eb
   - cftime-1.6.5-gfbf-2026.1.eb
+  - VTK-9.7.2-foss-2026.1.eb:
+      options:
+        # See https://github.com/easybuilders/easybuild-easyconfigs/pull/27120
+        from-commit: ef9d323c0099cd762f011c43bc90f736014651cc
+  - poppler-26.10.0-GCC-15.2.0.eb:
+      options:
+        # See https://github.com/easybuilders/easybuild-easyconfigs/pull/27126
+        from-commit: 13850f5b4b9a78fa8826d0269444d744f1e249c3
   - DP3-6.6-foss-2026.1.eb:
       options:
         # See https://github.com/easybuilders/easybuild-easyconfigs/pull/27452
